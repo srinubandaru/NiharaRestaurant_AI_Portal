@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nihara Restaurant | Tasty & Affordable Food in Chinthal, Hyderabad</title>
+    <meta name="description" content="Visit Nihara Restaurant in Quthbullapur for fresh, hygienic food, famous Veg Biryani, and friendly service. Pocket-friendly dining at ₹1-200. Get directions today!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" style="display: flex; align-items: center; gap: 15px; text-decoration: none;">
+                <!-- 3D Logo Image -->
+                <img src="nhr-logo.jpg" alt="NHR Retreat Logo" style="width: 60px; height: 60px; border-radius: 12px; object-fit: cover; box-shadow: 0 4px 8px rgba(0,0,0,0.4); margin-top: 2px; border: 1px solid rgba(255,255,255,0.1);" />
+                
+                <!-- Main Brand Name -->
+                <div style="display: flex; flex-direction: column; line-height: 1;">
+                    <span style="font-weight: 900; font-size: 1.8rem; letter-spacing: 1px; color: var(--secondary);">NIHARA</span>
+                    <span style="color: white; font-weight: 600; font-size: 0.8rem; letter-spacing: 4px;">RESTAURANT</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="tel:0000000000" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <button class="close-menu"><i class="fas fa-times"></i></button>
+        <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section as a Billboard/Poster -->
+    <header class="hero" style="background: url('hero-bg.jpg') center/cover; position: relative; padding: 150px 1.5rem 100px; display: flex; justify-content: center; align-items: center; min-height: 80vh;">
+        <div class="hero-overlay" style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5));"></div>
+        
+        <div class="poster-container" style="
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+            max-width: 1200px;
+            width: 100%;
+            flex-wrap: wrap;
+            background: rgba(29, 78, 216, 0.85);
+            backdrop-filter: blur(8px);
+            padding: 3rem 4rem;
+            border-radius: 8px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+            border: 2px solid rgba(255,255,255,0.2);
+        ">
+            <!-- Left: Logo Badge -->
+            <div class="poster-logo" style="display: flex; justify-content: center;">
+                <img src="nhr-logo.jpg" alt="NHR Retreat Logo" style="width: 170px; height: 170px; border-radius: 20px; object-fit: cover; box-shadow: 0px 10px 20px rgba(0,0,0,0.6); border: 2px solid rgba(255,255,255,0.1);" />
+            </div>
+
+            <!-- Center: Brand Name -->
+            <div class="poster-title" style="display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; flex: 1; min-width: 300px;">
+                <span style="font-family: 'Poppins', sans-serif; font-weight: 900; font-size: clamp(3rem, 6vw, 6rem); letter-spacing: 2px; color: var(--secondary); line-height: 1; text-shadow: 3px 3px 0 rgba(0,0,0,0.3);">NIHARA</span>
+                <span style="font-family: 'Poppins', sans-serif; font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.5rem); letter-spacing: clamp(4px, 1vw, 8px); color: white; line-height: 1; margin-top: 0.5rem; text-shadow: 2px 2px 0 rgba(0,0,0,0.3);">RESTAURANT</span>
+            </div>
+
+            <!-- Right: Menu List -->
+            <div class="poster-menu" style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 200px;">
+                <span style="color: white; font-weight: 700; font-size: 1.1rem; letter-spacing: 2px;">CONTINENTAL</span>
+                <span style="color: white; font-weight: 700; font-size: 1.1rem; letter-spacing: 2px;">KEBABS</span>
+                <span style="color: white; font-weight: 700; font-size: 1.1rem; letter-spacing: 2px;">TANDOORI</span>
+                <span style="color: white; font-weight: 700; font-size: 1.1rem; letter-spacing: 2px;">BIRYANI</span>
+                <span style="color: white; font-weight: 700; font-size: 1.1rem; letter-spacing: 2px;">BREAKFAST</span>
+                <span style="color: white; font-weight: 700; font-size: 1.1rem; letter-spacing: 2px;">JUICE</span>
+                <span style="color: white; font-weight: 700; font-size: 1.1rem; letter-spacing: 2px;">IRANI TEA</span>
+            </div>
+            
+            <!-- Call to action overlay -->
+            <div style="width: 100%; display: flex; justify-content: center; gap: 1rem; margin-top: 2rem;">
+                <a href="#menu" class="btn btn-secondary btn-large">View Menu</a>
+                <a href="#contact" class="btn btn-outline btn-large" style="border-color: white; color: white;">Get Directions</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick Trust Bar -->
+    <section class="trust-bar">
+        <div class="trust-container">
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-leaf"></i></div>
+                <div class="trust-text">Hygienic Atmosphere</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-rupee-sign"></i></div>
+                <div class="trust-text">Budget-Friendly (₹1–200)</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-smile"></i></div>
+                <div class="trust-text">Friendly Service</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Dishes / Menu Highlights -->
+    <section id="menu" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Local Favorites You Must Try</h2>
+                <p>Freshly prepared everyday with quality ingredients.</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Dish 1 -->
+                <div class="menu-card">
+                    <div style="padding: 1rem 1rem 0;">
+                        <img src="biryani.jpg" class="menu-image-3d" alt="Chicken Biryani">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-title-row">
+                            <h3><span class="veg-dot non-veg"></span> Chicken Biryani</h3>
+                            <span class="badge best-seller">⭐ Best Seller</span>
+                        </div>
+                        <p>The dish locals keep coming back for. Perfectly spiced, aromatic, and deeply satisfying.</p>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="menu-card">
+                    <div style="padding: 1rem 1rem 0;">
+                        <img src="appetizer.jpg" class="menu-image-3d" alt="Appetizer">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-title-row">
+                            <h3><span class="veg-dot non-veg"></span> Signature Appetizer</h3>
+                            <span class="badge must-try">Must Try</span>
+                        </div>
+                        <p>Fried to perfection with curry leaves and authentic spices. A highly recommended craving!</p>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="menu-card">
+                    <div style="padding: 1rem 1rem 0;">
+                        <img src="https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&q=80" class="menu-image-3d" alt="Tandoori & Kebabs">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-title-row">
+                            <h3><span class="veg-dot non-veg"></span> Tandoori & Kebabs</h3>
+                        </div>
+                        <p>Freshly grilled, smoky, and packed with spices. A perfect start to your meal.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-xl">
+                <a href="#" class="btn btn-outline" onclick="alert('PDF Download Placeholder')">
+                    <i class="fas fa-download"></i> Download Full Menu PDF
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / About -->
+    <section id="about" class="section">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2>Great Food, Decent Ambience, Honest Prices</h2>
+                <p class="subtitle">Why Quthbullapur locals keep coming back.</p>
+                
+                <p>Rooted in Chinthal, Nihara Restaurant was built to give our neighborhood a clean, comfortable, and affordable place to enjoy great daily meals without compromising on taste or quality.</p>
+                
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle text-primary"></i> <strong>100% Hygienic Atmosphere:</strong> Spotless kitchen protocols for your family's safety.</li>
+                    <li><i class="fas fa-check-circle text-primary"></i> <strong>Honest Pricing:</strong> Generous portions priced comfortably from ₹1–200.</li>
+                    <li><i class="fas fa-check-circle text-primary"></i> <strong>Friendly Management:</strong> Hands-on local owners who care about your experience.</li>
+                </ul>
+
+                <a href="#contact" class="btn btn-primary mt-lg">Visit Us Today</a>
+            </div>
+            
+            <div class="about-image-wrapper">
+                <img src="storefront-wide.jpg" alt="Nihara Restaurant Front" style="width:100%; border-radius:16px; box-shadow:0 15px 30px rgba(0,0,0,0.5); position:relative; z-index:2; border: 4px solid white;">
+                <!-- Decorative elements behind image -->
+                <div class="blob-shape"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="section bg-light">
+        <div class="container">
+            <div class="reviews-header">
+                <h2>⭐️ 4.4 / 5.0</h2>
+                <p>Based on 16+ Real Google Reviews</p>
+                <a href="#" class="btn btn-outline btn-sm mt-md">Leave us a Review on Google</a>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Great <strong>hygienic atmosphere</strong> and a very decent ambience. Perfect for families."</p>
+                    <div class="reviewer">- Local Diner</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Very <strong>friendly management</strong> and good, quick service. Highly recommended."</p>
+                    <div class="reviewer">- Google Guide</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Fresh and tasty food at <strong>reasonable prices</strong>. The veg biryani is awesome!"</p>
+                    <div class="reviewer">- Regular Customer</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Directions -->
+    <section id="contact" class="section map-section-container p-0">
+        <div class="map-wrapper">
+            <!-- Embedded Google Map Placeholder -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.1070562725455!2d78.4616!3d17.5028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDMwJzEwLjEiTiA3OMKwMjcnNDEuOCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+        
+        <div class="container contact-overlap">
+            <div class="contact-card">
+                <h2>Visit Nihara Restaurant</h2>
+                <p class="subtitle">Located right in the heart of Chinthal.</p>
+                
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt text-primary"></i>
+                        <div>
+                            <strong>Address:</strong><br>
+                            FFV5+JX7, Prasoona Nagar Road,<br>
+                            Chinthal, Quthbullapur,<br>
+                            Hyderabad, Telangana 500054
+                        </div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <i class="fas fa-clock text-primary"></i>
+                        <div>
+                            <strong>Opening Hours:</strong><br>
+                            Mon-Sun: [ADD OPENING HOURS]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-actions">
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-primary btn-block">
+                        <i class="fas fa-directions"></i> Navigate Now
+                    </a>
+                    <a href="tel:0000000000" class="btn btn-outline btn-block mt-sm">
+                        <i class="fas fa-phone"></i> Call: [ADD PHONE]
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container faq-container">
+            <div class="section-header">
+                <h2>Quick Questions</h2>
+                <p>Everything you need to know before you visit.</p>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Where exactly is Nihara Restaurant located?</span>
+                        <i class="fas fa-chevron-down icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We are located at FFV5+JX7, Prasoona Nagar Road, Chinthal, Quthbullapur, Hyderabad, Telangana 500054.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is it a good place for families?</span>
+                        <i class="fas fa-chevron-down icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We pride ourselves on a decent ambience, highly hygienic atmosphere, and friendly management that makes it perfect for local family dining.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is the average cost for a meal?</span>
+                        <i class="fas fa-chevron-down icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our pricing is very budget-friendly and reasonable, typically ranging from just ₹1 to ₹200 per person.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you serve both Veg and Non-Veg?</span>
+                        <i class="fas fa-chevron-down icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a wide variety of freshly prepared vegetarian and non-vegetarian dishes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-xl">
+                <a href="https://wa.me/0000000000" class="btn btn-outline">
+                    <i class="fab fa-whatsapp"></i> Ask on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Nihara Restaurant</h3>
+                <p>The cleanest and most affordable family dining experience in Quthbullapur.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#menu">View Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact & Map</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nihara Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons (Mobile friendly) -->
+    <div class="floating-actions">
+        <a href="https://wa.me/0000000000" class="fab fab-whatsapp" aria-label="WhatsApp Us">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://maps.google.com" target="_blank" class="fab fab-map" aria-label="Get Directions">
+            <i class="fas fa-directions"></i>
+        </a>
+        <a href="tel:0000000000" class="fab fab-phone" aria-label="Call Now">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
